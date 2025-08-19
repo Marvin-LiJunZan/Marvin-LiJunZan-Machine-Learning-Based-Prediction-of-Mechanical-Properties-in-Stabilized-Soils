@@ -29,7 +29,7 @@ The above diagram illustrates the comprehensive machine learning framework for p
 - **Performance Metrics**: R², RMSE, MAE, and custom geotechnical metrics
 - **Feature Importance**: SHAP values, permutation importance, and built-in feature rankings
 - **Model Interpretability**: Partial dependence plots, interaction effects, and SHAP analysis
-- **Uncertainty Quantification**: Prediction intervals using bootstrap and Monte Carlo methods
+
 
 ### 🎯 **Prediction & Application**
 
@@ -109,7 +109,7 @@ Experimental and alternative model implementations:
 - `GPR.ipynb` - Gaussian Process Regression
 - `svm.ipynb` - Support Vector Machine
 - `Bayes Regression.ipynb` - Bayesian regression
-- `Bootstrap-XGBoost.ipynb` - Bootstrap aggregated XGBoost
+
 - `automl.ipynb` - Automated machine learning
 - `extra_trees.ipynb` - Extra Trees regressor
 - `gep.ipynb` - Gene Expression Programming
@@ -152,8 +152,7 @@ Comprehensive Deep Forest model outputs:
 - `combined_effects_*.tiff` - Combined effect analysis plots
 - `response_surface.tiff` - Response surface visualization
 - `ternary_composition_*.tiff` - Ternary composition plots
-- `bootstrap_prediction_interval*.csv/.png` - Bootstrap prediction intervals
-- `mc_prediction_interval*.csv/.tiff` - Monte Carlo prediction intervals
+
 - `quantile_regression_interval*.csv/.tiff` - Quantile regression intervals
 - `robustness_*.csv/.tiff` - Model robustness analysis
 - `optimization_*.json` - Hyperparameter optimization logs
@@ -190,7 +189,7 @@ Comprehensive Deep Forest model outputs:
 - **SHAP Analysis**: Model interpretability and feature importance
 - **Partial Dependence Plots**: Individual and interaction effects
 - **3D Visualizations**: Multi-dimensional relationship analysis
-- **Prediction Intervals**: Bootstrap, Monte Carlo, and quantile regression
+
 - **Robustness Testing**: Gaussian noise and outlier sensitivity
 
 ### 🛠 **Feature Engineering**
