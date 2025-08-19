@@ -6,31 +6,33 @@ This repository contains a comprehensive machine learning framework for predicti
 
 This project implements multiple machine learning models to predict the mechanical properties of stabilized soils, with a focus on unconfined compressive strength. The framework includes data preprocessing, feature engineering, model training, evaluation, and comprehensive analysis tools.
 
-![1755563704417](image/README/1755563704417.png)
-
 ## Framework Architecture
 
 The above diagram illustrates the comprehensive machine learning framework for predicting mechanical properties in stabilized soils. The framework consists of four main components:
 
-### 🔄 **Data Processing Pipeline**
+🔄 **Data Processing Pipeline**
+
 - **Data Collection**: Multiple datasets from various sources including geopolymer soils, concrete, and stabilized soil studies
 - **Data Preprocessing**: Statistical analysis, correlation studies, and feature engineering
 - **Feature Selection**: Dimensionality reduction using PCA and correlation-based filtering
 - **Data Splitting**: Train/validation/test splits with proper stratification
 
 ### 🧠 **Model Development**
+
 - **Algorithm Selection**: Implementation of 20+ machine learning algorithms
 - **Hyperparameter Optimization**: Automated tuning using grid search and Bayesian optimization
 - **Cross-Validation**: K-fold validation for robust performance estimation
 - **Ensemble Methods**: Advanced techniques like Deep Forest and stacking
 
 ### 📊 **Model Evaluation & Analysis**
+
 - **Performance Metrics**: R², RMSE, MAE, and custom geotechnical metrics
 - **Feature Importance**: SHAP values, permutation importance, and built-in feature rankings
 - **Model Interpretability**: Partial dependence plots, interaction effects, and SHAP analysis
 - **Uncertainty Quantification**: Prediction intervals using bootstrap and Monte Carlo methods
 
 ### 🎯 **Prediction & Application**
+
 - **UCS Prediction**: Primary target for unconfined compressive strength
 - **Composition Optimization**: Optimal mix design recommendations
 - **Sensitivity Analysis**: Understanding parameter influence on soil strength
@@ -150,13 +152,11 @@ Comprehensive Deep Forest model outputs:
 - `combined_effects_*.tiff` - Combined effect analysis plots
 - `response_surface.tiff` - Response surface visualization
 - `ternary_composition_*.tiff` - Ternary composition plots
-- `alkali_composition_*.tiff` - Alkali composition analysis
 - `bootstrap_prediction_interval*.csv/.png` - Bootstrap prediction intervals
 - `mc_prediction_interval*.csv/.tiff` - Monte Carlo prediction intervals
 - `quantile_regression_interval*.csv/.tiff` - Quantile regression intervals
 - `robustness_*.csv/.tiff` - Model robustness analysis
 - `optimization_*.json` - Hyperparameter optimization logs
-- `alkali_activator_effect_analysis/` - Detailed alkali activator effect analysis
 
 #### 📁 `RANDOM_FOREST_MODEL/`
 
@@ -192,7 +192,6 @@ Comprehensive Deep Forest model outputs:
 - **3D Visualizations**: Multi-dimensional relationship analysis
 - **Prediction Intervals**: Bootstrap, Monte Carlo, and quantile regression
 - **Robustness Testing**: Gaussian noise and outlier sensitivity
-- **Alkali Activator Analysis**: Specialized geotechnical insights
 
 ### 🛠 **Feature Engineering**
 
